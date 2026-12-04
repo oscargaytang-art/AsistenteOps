@@ -1,0 +1,23 @@
+tipo,entrada,salida,confianza,contexto,latencia_ms,ida_vuelta_ms
+texto,"Hola, buenos días",saludo,0.769,False,4.9,429.6
+texto,"me toca cerrar, ¿qué hago?",checklist_cierre,0.759,False,4.0,48.1
+texto,el refri marca 8 grados,temperatura,0.692,False,4.0,51.0
+texto,¿y luego qué hago?,temperatura,0.213,True,4.1,51.0
+texto,la freidora no funciona,reportar_incidencia,0.496,False,4.5,48.5
+texto,¿cuándo pagan la quincena?,nomina,0.829,False,4.0,90.2
+texto,tengo un cliente molesto,queja_cliente,0.788,False,4.1,184.8
+texto,el POS no imprime,soporte_pos,0.777,False,4.1,47.7
+texto,quiero pedir permiso el viernes,permiso_falta,0.69,False,5.7,63.7
+texto,cuéntame un chiste,fuera_alcance,0.596,False,3.7,42.4
+texto,"gracias, hasta luego",despedida,0.818,False,4.5,44.4
+imagen,aguacate_01.jpg,manzana en mal estado → revision_manual,0.555,,106.4,166.4
+imagen,jitomate_01.jpg,naranja fresca → apto,0.816,,108.6,153.7
+imagen,manzana_amarilla_06.jpg,manzana fresca → apto,0.787,,106.3,175.9
+imagen,manzana_amarilla_09_mancha.jpg,manzana en mal estado → merma,0.998,,118.2,166.5
+imagen,manzana_amarilla_12_mancha.jpg,plátano fresca → apto,0.804,,107.1,143.3
+imagen,manzana_bicolor_01.jpg,manzana en mal estado → merma,0.999,,103.7,139.1
+imagen,manzana_bicolor_05.jpg,manzana en mal estado → merma,0.976,,106.8,182.7
+imagen,manzana_roja_14.jpg,manzana fresca → apto,0.968,,104.2,171.3
+imagen,manzana_roja_17.jpg,manzana fresca → apto,0.967,,121.3,176.5
+error,POST /chat sin mensaje,400,,,,
+error,POST /imagen sin archivo,400,,,,

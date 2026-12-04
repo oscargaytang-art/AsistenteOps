@@ -1,0 +1,9 @@
+flask>=3.0
+streamlit>=1.35
+requests
+tensorflow>=2.15
+scikit-learn>=1.3
+nltk>=3.8
+joblib
+numpy
+pillow
