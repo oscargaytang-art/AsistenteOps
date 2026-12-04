@@ -10,7 +10,7 @@ naranja; fresca o en mal estado).
 
 ```
 Usuario ──► Streamlit (app.py) ──HTTP/JSON──► API Flask (api.py) ──► nucleo.py
-                                                   │                  ├─ NLP: normalización → tokens → stopwords → stemming → TF‑IDF (palabras + caracteres) → SVM calibrado
+                                                   │                  ├─ NLP: normalización → tokens → stopwords → stemming → TF‑IDF (1‑2 gramas) → SVM calibrado
                                                    │                  ├─ Visión: ResNet50 (ImageNet) + fine‑tuning, 6 clases, umbral de confianza 0.70
                                                    │                  └─ Agente: memoria de sesión, umbral de texto 0.30, reglas de dictamen (apto / merma / revisión manual)
 Cloudflare Tunnel ──► URL pública
@@ -41,10 +41,22 @@ curl -X POST $API/imagen -F "archivo=@manzana.jpg" -F "sesion=demo"
 ```
 
 ## Resultados principales
-- Clasificador de intenciones (16 clases, TF‑IDF palabras+caracteres + SVM): accuracy 0.787 en prueba.
-- Clasificador visual (ResNet50 + fine‑tuning, 6 clases): accuracy 0.994 en el conjunto de prueba de Kaggle.
-- Prueba con fotos reales de supermercado: ver `evidencias/` y el documento técnico.
+| Componente | Resultado |
+|---|---|
+| Intenciones (16 clases, TF‑IDF + SVM) | accuracy 0.787 · F1 macro 0.800 (reglas del Avance 1: 0.760) |
+| Visión – CNN desde cero | accuracy 0.954 |
+| Visión – ResNet50 + fine‑tuning | accuracy 0.996 · F1 macro 0.996 (Kaggle) · fresca vs. en mal estado 0.998 |
+| Fotos reales de supermercado | 13 de 20 manzanas correctas (65 %); 5 de 6 productos desconocidos recibieron dictamen “seguro” |
+| API publicada | 11/11 consultas de texto correctas · latencia 4 ms (texto) y 109 ms (imagen) en servidor |
+
+Detalle en `evidencias/` y en el documento técnico.
+
+## Demo
+- App: https://texas-interracial-safe-assurance.trycloudflare.com
+- API: https://plug-std-immune-personally.trycloudflare.com/health
+
+(URLs temporales de Cloudflare Tunnel: activas mientras la sesión de Colab está abierta.)
 
 ## Limitaciones
-El modelo de imagen sólo conoce manzana, plátano y naranja. El dataset de Kaggle tiene imágenes aumentadas casi
+El modelo de imagen sólo conoce manzana, plátano y naranja y, ante otros productos, suele responder con confianza alta; falta un detector de “otro producto”. El dataset de Kaggle tiene imágenes aumentadas casi
 duplicadas, por lo que su accuracy está inflada. El despliegue en Colab vive mientras la sesión está activa.
