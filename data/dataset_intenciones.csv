@@ -1,0 +1,401 @@
+texto,intencion
+hola,saludo
+hola buenos días,saludo
+buenas tardes,saludo
+buenas noches,saludo
+qué tal,saludo
+hey qué onda,saludo
+buen día,saludo
+saludos,saludo
+hola asistente,saludo
+"hola, ¿estás ahí?",saludo
+buenos dias,saludo
+q onda,saludo
+hola qué tal todo,saludo
+muy buenas,saludo
+"hola, inicio mi turno",saludo
+"buenas, ¿me ayudas?",saludo
+holaa,saludo
+buen día equipo,saludo
+qué hubo,saludo
+"hola, soy nuevo aquí",saludo
+buenas tardes asistente,saludo
+hola de nuevo,saludo
+saludos desde cocina,saludo
+hey,saludo
+"hola, ¿cómo estás?",saludo
+¿cuál es el checklist de apertura?,checklist_apertura
+¿cómo abro la tienda?,checklist_apertura
+pasos para abrir el restaurante,checklist_apertura
+¿qué tengo que revisar al abrir?,checklist_apertura
+procedimiento de apertura,checklist_apertura
+"voy a abrir, ¿qué hago primero?",checklist_apertura
+lista de apertura,checklist_apertura
+¿qué se revisa antes de abrir al público?,checklist_apertura
+"me toca abrir mañana, ¿qué hago?",checklist_apertura
+checklist para abrir,checklist_apertura
+como abro la sucursal,checklist_apertura
+¿cuánto tiempo antes debo llegar para abrir?,checklist_apertura
+apertura de tienda,checklist_apertura
+qué hago al iniciar el turno de la mañana,checklist_apertura
+pasos de apertura de cocina,checklist_apertura
+¿qué hay que encender al abrir?,checklist_apertura
+"es mi primera apertura, ayúdame",checklist_apertura
+tareas de apertura,checklist_apertura
+¿cómo preparo la caja al abrir?,checklist_apertura
+protocolo de apertura,checklist_apertura
+checklist apertura porfa,checklist_apertura
+¿qué firmo al abrir?,checklist_apertura
+antes de abrir qué reviso,checklist_apertura
+abrir el local paso a paso,checklist_apertura
+apertura matutina,checklist_apertura
+¿cuál es el checklist de cierre?,checklist_cierre
+¿cómo cierro la tienda?,checklist_cierre
+pasos para cerrar el restaurante,checklist_cierre
+procedimiento de cierre,checklist_cierre
+"me toca cerrar, ¿qué hago?",checklist_cierre
+lista de cierre,checklist_cierre
+¿qué se hace al cerrar?,checklist_cierre
+checklist para cerrar,checklist_cierre
+como cierro la sucursal,checklist_cierre
+cierre de turno nocturno,checklist_cierre
+¿cómo hago el corte de caja al cerrar?,checklist_cierre
+tareas de cierre,checklist_cierre
+qué apago al cerrar,checklist_cierre
+¿activo la alarma al cerrar?,checklist_cierre
+cerrar el local paso a paso,checklist_cierre
+protocolo de cierre,checklist_cierre
+checklist cierre porfa,checklist_cierre
+"voy a cerrar, recuérdame los pasos",checklist_cierre
+¿qué limpio antes de cerrar?,checklist_cierre
+cierre de cocina,checklist_cierre
+"último turno, ¿cómo cierro?",checklist_cierre
+procedimiento al terminar el día,checklist_cierre
+qué hago antes de irme a las 11,checklist_cierre
+cierre del restaurante,checklist_cierre
+pasos de cierre de caja y alarma,checklist_cierre
+¿a qué hora abre el restaurante?,horario
+¿a qué hora cierran?,horario
+horario de la tienda,horario
+¿cuál es mi horario?,horario
+horarios de turno,horario
+¿a qué hora entra el turno vespertino?,horario
+¿cuándo empieza el turno matutino?,horario
+horario de operación,horario
+¿qué horario tiene la sucursal?,horario
+a q hora abrimos,horario
+¿hasta qué hora está abierto?,horario
+horario de atención al público,horario
+¿a qué hora salgo?,horario
+quiero cambiar mi turno,horario
+horario del fin de semana,horario
+¿cuántas horas dura el turno?,horario
+hora de entrada,horario
+hora de salida del turno de la tarde,horario
+turnos disponibles,horario
+¿abrimos los domingos?,horario
+a qué hora llega el turno de noche,horario
+horarios de comida,horario
+¿cuándo es mi descanso?,horario
+horario de mañana,horario
+qué turnos hay,horario
+¿cómo reviso el inventario?,inventario
+necesito ver el stock de insumos,inventario
+¿cuánto queda de aceite?,inventario
+consultar existencias,inventario
+¿hay suficiente harina?,inventario
+inventario de bebidas,inventario
+revisar inventario en el sistema,inventario
+¿dónde veo el stock?,inventario
+¿cómo sé cuánto producto queda?,inventario
+stock en tiempo real,inventario
+nivel de insumos críticos,inventario
+conteo de inventario,inventario
+existencias de salsas,inventario
+¿qué hago si el inventario está bajo?,inventario
+inventario semanal,inventario
+revisar cuánto hay de vasos,inventario
+inventario de suministros,inventario
+¿cuántas cajas quedan?,inventario
+módulo de inventario,inventario
+faltante en el conteo,inventario
+quiero hacer el conteo físico,inventario
+diferencias de inventario,inventario
+reporte de existencias,inventario
+cuánto hay en almacén,inventario
+stock bajo de carne,inventario
+¿cómo hago un pedido al proveedor?,pedido_proveedor
+necesito pedir insumos,pedido_proveedor
+solicitar reabastecimiento,pedido_proveedor
+orden de compra,pedido_proveedor
+"se acabó la leche, ¿cómo pido más?",pedido_proveedor
+¿cuál es el teléfono del proveedor?,pedido_proveedor
+pedir verduras,pedido_proveedor
+¿qué formulario uso para pedir?,pedido_proveedor
+quiero hacer una orden al proveedor,pedido_proveedor
+reabastecer bebidas,pedido_proveedor
+¿cuánto tarda en llegar el pedido?,pedido_proveedor
+contacto de proveedores,pedido_proveedor
+pedido urgente de pan,pedido_proveedor
+"faltan insumos, ¿a quién le pido?",pedido_proveedor
+formulario F-INV-03,pedido_proveedor
+solicitud de compra,pedido_proveedor
+el proveedor no llegó,pedido_proveedor
+pedir más vasos,pedido_proveedor
+cómo pido producto,pedido_proveedor
+¿quién aprueba los pedidos?,pedido_proveedor
+restock de refrescos,pedido_proveedor
+pedido de lácteos,pedido_proveedor
+necesito hacer un pedido,pedido_proveedor
+llamar al proveedor de vegetales,pedido_proveedor
+compra de insumos,pedido_proveedor
+la freidora no funciona,reportar_incidencia
+quiero reportar una falla,reportar_incidencia
+se descompuso la estufa,reportar_incidencia
+hay una fuga de agua,reportar_incidencia
+¿cómo reporto un problema?,reportar_incidencia
+se rompió la máquina de hielo,reportar_incidencia
+la campana no enciende,reportar_incidencia
+reportar incidencia,reportar_incidencia
+tenemos una avería en cocina,reportar_incidencia
+huele a gas,reportar_incidencia
+se fue la luz,reportar_incidencia
+el horno está fallando,reportar_incidencia
+hubo un accidente en cocina,reportar_incidencia
+¿a quién llamo si algo se rompe?,reportar_incidencia
+incidencia en el comedor,reportar_incidencia
+se cayó un estante,reportar_incidencia
+la licuadora echa chispas,reportar_incidencia
+el baño está tapado,reportar_incidencia
+falla en el aire acondicionado,reportar_incidencia
+levantar reporte de mantenimiento,reportar_incidencia
+el grifo gotea,reportar_incidencia
+la puerta del almacén no cierra,reportar_incidencia
+un cliente se resbaló,reportar_incidencia
+problema con la tarja,reportar_incidencia
+reporte de equipo dañado,reportar_incidencia
+¿cuál debe ser la temperatura del refrigerador?,temperatura
+temperatura del congelador,temperatura
+el refri está a 8 grados,temperatura
+¿a cuántos grados deben estar los alimentos calientes?,temperatura
+control de temperaturas,temperatura
+cadena de frío,temperatura
+el congelador está muy caliente,temperatura
+¿cada cuánto registro la temperatura?,temperatura
+hoja de control de temperatura,temperatura
+termómetro de cocina,temperatura
+rango de refrigeración,temperatura
+el cuarto frío no enfría,temperatura
+temperatura correcta de la carne,temperatura
+¿qué hago si el refrigerador está fuera de rango?,temperatura
+registro F-CAL-01,temperatura
+a qué temperatura se guarda el pollo,temperatura
+temperatura mínima de alimentos calientes,temperatura
+el refrigerador marca 6 grados,temperatura
+grados del congelador,temperatura
+lectura de temperaturas,temperatura
+revisar temperatura de la cámara,temperatura
+el producto llegó tibio,temperatura
+temperatura de recepción,temperatura
+cuántos grados debe tener el refri,temperatura
+se calentó el congelador,temperatura
+¿cómo pido un permiso?,permiso_falta
+no puedo ir mañana,permiso_falta
+"estoy enfermo, ¿qué hago?",permiso_falta
+quiero justificar una falta,permiso_falta
+solicitar permiso por cita médica,permiso_falta
+"falté ayer, ¿cómo lo justifico?",permiso_falta
+necesito faltar el viernes,permiso_falta
+permiso por enfermedad,permiso_falta
+formulario F-RH-07,permiso_falta
+tengo una emergencia familiar,permiso_falta
+¿con cuánta anticipación pido permiso?,permiso_falta
+ausencia justificada,permiso_falta
+"me siento mal, no voy a llegar",permiso_falta
+quiero pedir vacaciones,permiso_falta
+¿cuántas faltas puedo tener?,permiso_falta
+incapacidad del IMSS,permiso_falta
+permiso para un trámite,permiso_falta
+no llego a mi turno,permiso_falta
+cómo aviso que voy a faltar,permiso_falta
+solicitud de ausencia,permiso_falta
+tengo cita en el doctor,permiso_falta
+justificante médico,permiso_falta
+falta injustificada,permiso_falta
+pedir día libre,permiso_falta
+me enfermé,permiso_falta
+¿cuándo pagan?,nomina
+¿cuándo es el pago de quincena?,nomina
+¿dónde veo mi recibo de nómina?,nomina
+no me llegó el pago,nomina
+mi sueldo viene incompleto,nomina
+consulta de nómina,nomina
+fecha de pago,nomina
+¿me pagan en efectivo o depósito?,nomina
+recibo de nómina digital,nomina
+aclaración de pago,nomina
+prestaciones,nomina
+¿cuándo pagan el bono?,nomina
+quincena,nomina
+descuento en mi nómina,nomina
+salario,nomina
+pago de horas extra,nomina
+¿cuándo depositan?,nomina
+contacto de RH para pagos,nomina
+me pagaron de menos,nomina
+aguinaldo,nomina
+portal mi nómina,nomina
+cuánto gano por hora,nomina
+pago de prima vacacional,nomina
+cambio de cuenta bancaria para nómina,nomina
+retención de impuestos en mi pago,nomina
+¿cuál es el protocolo de limpieza?,higiene
+cada cuánto me lavo las manos,higiene
+protocolo de higiene,higiene
+cómo desinfecto las mesas,higiene
+uniforme obligatorio en cocina,higiene
+sanitizar superficies,higiene
+limpieza del comedor,higiene
+¿uso guantes y cofia?,higiene
+reglas de inocuidad,higiene
+cada cuánto se trapea,higiene
+solución clorada,higiene
+lavado de manos,higiene
+limpieza de baños,higiene
+manual de inocuidad,higiene
+cómo limpio la plancha,higiene
+desinfección de utensilios,higiene
+higiene personal,higiene
+limpieza profunda,higiene
+qué uso para sanitizar,higiene
+equipo de protección,higiene
+manejo higiénico de alimentos,higiene
+limpiar la campana,higiene
+protocolo sanitario,higiene
+lavar verduras,higiene
+tengo que usar cubrebocas,higiene
+tengo un cliente molesto,queja_cliente
+un cliente se quejó de su comida,queja_cliente
+¿cómo manejo una queja?,queja_cliente
+el cliente quiere un reembolso,queja_cliente
+¿puedo hacer una devolución?,queja_cliente
+cliente insatisfecho,queja_cliente
+me reclamaron por el tiempo de espera,queja_cliente
+queja de cliente,queja_cliente
+el cliente encontró un pelo en su plato,queja_cliente
+un cliente está gritando,queja_cliente
+reclamación por cobro,queja_cliente
+cliente enojado,queja_cliente
+devolución de un platillo,queja_cliente
+el pedido llegó frío y el cliente se quejó,queja_cliente
+quiere hablar con el gerente,queja_cliente
+qué hago si un cliente no paga,queja_cliente
+cliente pide descuento por mal servicio,queja_cliente
+mala experiencia del cliente,queja_cliente
+registrar queja QJC,queja_cliente
+el cliente dejó mala reseña,queja_cliente
+reclamo por orden equivocada,queja_cliente
+cómo calmo a un cliente,queja_cliente
+cliente amenaza con demandar,queja_cliente
+queja por la limpieza,queja_cliente
+el cliente pide su dinero,queja_cliente
+la caja no imprime ticket,soporte_pos
+el POS no funciona,soporte_pos
+la terminal no cobra,soporte_pos
+se trabó el sistema de caja,soporte_pos
+no pasa la tarjeta,soporte_pos
+la pantalla de la caja está congelada,soporte_pos
+error en el punto de venta,soporte_pos
+soporte de TI,soporte_pos
+no puedo cerrar sesión en la caja,soporte_pos
+la impresora de tickets no sirve,soporte_pos
+el sistema está lento,soporte_pos
+falla en la terminal bancaria,soporte_pos
+cómo reinicio el POS,soporte_pos
+no hay conexión en caja,soporte_pos
+no abre el sistema,soporte_pos
+me sale error al cobrar,soporte_pos
+la computadora no prende,soporte_pos
+contacto de soporte técnico,soporte_pos
+no registra la venta,soporte_pos
+la caja no da cambio en sistema,soporte_pos
+el lector de código no funciona,soporte_pos
+se borró la orden en el sistema,soporte_pos
+falla de red en caja,soporte_pos
+no imprime la comanda,soporte_pos
+terminal sin señal,soporte_pos
+adiós,despedida
+"gracias, hasta luego",despedida
+nos vemos,despedida
+bye,despedida
+muchas gracias,despedida
+hasta mañana,despedida
+chao,despedida
+"eso es todo, gracias",despedida
+"me voy, gracias",despedida
+hasta pronto,despedida
+"listo, gracias",despedida
+salir,despedida
+"terminé mi turno, adiós",despedida
+gracias por la ayuda,despedida
+ok gracias,despedida
+"buenas noches, me retiro",despedida
+ya no necesito nada,despedida
+"perfecto, gracias",despedida
+hasta la próxima,despedida
+nos vemos mañana,despedida
+gracias asistente,despedida
+bye bye,despedida
+eso era todo,despedida
+me despido,despedida
+adios,despedida
+¿esta fruta está buena?,revisar_insumo
+quiero revisar si el plátano sigue bien,revisar_insumo
+te mando foto de las manzanas,revisar_insumo
+¿puedo usar estas naranjas?,revisar_insumo
+revisa este insumo,revisar_insumo
+checa si la fruta está podrida,revisar_insumo
+analiza la foto del producto,revisar_insumo
+¿esto se puede servir?,revisar_insumo
+"la fruta tiene manchas, ¿la tiro?",revisar_insumo
+evaluar calidad de la fruta,revisar_insumo
+foto del plátano,revisar_insumo
+dime si la manzana está fresca,revisar_insumo
+revisión de calidad con foto,revisar_insumo
+creo que las naranjas se echaron a perder,revisar_insumo
+¿está en buen estado?,revisar_insumo
+verifica la frescura,revisar_insumo
+¿lo mando a merma?,revisar_insumo
+subo una imagen del insumo,revisar_insumo
+clasifica esta fruta,revisar_insumo
+la recepción de fruta llegó rara,revisar_insumo
+revisa si sirve esta manzana,revisar_insumo
+checa la calidad del producto,revisar_insumo
+esta naranja huele raro,revisar_insumo
+quiero saber si la fruta está podrida,revisar_insumo
+analiza esta imagen,revisar_insumo
+¿puedes pedir pizza a domicilio?,fuera_alcance
+¿quién ganó el partido?,fuera_alcance
+cuéntame un chiste,fuera_alcance
+¿qué clima hará mañana?,fuera_alcance
+recomiéndame una película,fuera_alcance
+¿cuál es la capital de Francia?,fuera_alcance
+escribe un poema,fuera_alcance
+¿cuánto cuesta un iPhone?,fuera_alcance
+ayúdame con mi tarea de matemáticas,fuera_alcance
+¿cómo invierto en bolsa?,fuera_alcance
+pon música,fuera_alcance
+¿qué hora es en Japón?,fuera_alcance
+quiero comprar un coche,fuera_alcance
+traduce esto al inglés,fuera_alcance
+¿cuál es tu color favorito?,fuera_alcance
+reserva un vuelo,fuera_alcance
+dame una receta de pastel,fuera_alcance
+¿quién es el presidente?,fuera_alcance
+juguemos algo,fuera_alcance
+háblame de dinosaurios,fuera_alcance
+abre netflix,fuera_alcance
+cuál es el mejor celular,fuera_alcance
+hazme un resumen de noticias,fuera_alcance
+¿me prestas dinero?,fuera_alcance
+sabes bailar,fuera_alcance

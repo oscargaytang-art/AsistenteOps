@@ -7,17 +7,45 @@ API_URL = os.environ.get('API_URL', 'http://localhost:5000')
 
 st.set_page_config(page_title='AsistenteOps', page_icon='🍽️', layout='centered')
 
+
+@st.cache_resource(show_spinner='Iniciando la API y cargando los modelos (solo la primera vez, ~1 min)…')
+def asegurar_api():
+    """Si no hay una API Flask externa (p. ej. en Streamlit Community Cloud), la levanta en un hilo
+    dentro del mismo contenedor, en el puerto 5000. La app sigue hablando con ella por HTTP/JSON."""
+    try:
+        if requests.get(f'{API_URL}/health', timeout=3).ok:
+            return 'externa'
+    except Exception:
+        pass
+    import threading, time
+    import api                                      # al importarse carga los modelos
+    threading.Thread(target=lambda: api.app.run(host='127.0.0.1', port=5000, use_reloader=False),
+                     daemon=True).start()
+    for _ in range(60):
+        try:
+            if requests.get('http://127.0.0.1:5000/health', timeout=2).ok:
+                return 'interna'
+        except Exception:
+            time.sleep(1)
+    return 'sin api'
+
+
+if API_URL.startswith('http://localhost') or API_URL.startswith('http://127.0.0.1'):
+    asegurar_api()
+
 if 'sesion' not in st.session_state:
     st.session_state.sesion = str(uuid.uuid4())
     st.session_state.historial = [{'rol': 'assistant', 'texto':
         '¡Hola! Soy **AsistenteOps** 👋 Te ayudo con apertura, cierre, inventario, temperaturas, incidencias, RH '
         'y puedo revisar si una fruta está apta: súbela en el panel de la izquierda.'}]
     st.session_state.foto_id = None
+    st.session_state.uploader_n = st.session_state.get('uploader_n', 0) + 1
 
 # ---------------- Barra lateral ----------------
 with st.sidebar:
     st.header('📸 Revisar insumo')
-    foto = st.file_uploader('Foto de manzana, plátano o naranja', type=['jpg', 'jpeg', 'png', 'webp'])
+    foto = st.file_uploader('Foto de manzana, plátano o naranja', type=['jpg', 'jpeg', 'png', 'webp'],
+                            key=f"foto_{st.session_state.uploader_n}")   # clave nueva = uploader vacío
     st.divider()
     st.header('⚙️ Estado del servicio')
     try:

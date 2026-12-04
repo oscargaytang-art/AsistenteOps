@@ -82,12 +82,51 @@ def construir_modelo_vision(num_clases):
     salidas = layers.Dense(num_clases, activation='softmax')(x)
     return models.Model(entradas, salidas, name='resnet50_frutas')
 
+WEIGHTS_URL = os.environ.get('WEIGHTS_URL',
+    'https://github.com/oscargaytang-art/AsistenteOps/releases/download/v1.0/resnet50_frutas.weights.h5')
+
+def _descargar_pesos(destino):
+    """En la nube los pesos (~95 MB) no viven en el repo: se descargan del Release de GitHub."""
+    import requests
+    os.makedirs(os.path.dirname(destino), exist_ok=True)
+    with requests.get(WEIGHTS_URL, stream=True, timeout=300) as r:
+        r.raise_for_status()
+        with open(destino + '.tmp', 'wb') as f:
+            for trozo in r.iter_content(1 << 20):
+                f.write(trozo)
+    os.replace(destino + '.tmp', destino)
+
+def _entrenar_texto():
+    """Respaldo: reentrena el clasificador con la misma configuración del notebook
+    (TF-IDF 1-2 gramas + SVM calibrado, partición 80/20 estratificada, semilla 42)."""
+    import pandas as pd
+    from sklearn.pipeline import Pipeline
+    from sklearn.feature_extraction.text import TfidfVectorizer
+    from sklearn.svm import LinearSVC
+    from sklearn.calibration import CalibratedClassifierCV
+    from sklearn.model_selection import train_test_split
+    df = pd.read_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'dataset_intenciones.csv'))
+    X = df.texto.apply(preprocesar)
+    X_tr, _, y_tr, _ = train_test_split(X, df.intencion, test_size=0.2, stratify=df.intencion, random_state=42)
+    return Pipeline([('vec', TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)),
+                     ('clf', CalibratedClassifierCV(LinearSVC(C=1.0, random_state=42), cv=3))]).fit(X_tr, y_tr)
+
 def cargar_modelos(dir_modelos=DIR_MODELOS):
-    modelo_texto = joblib.load(os.path.join(dir_modelos, 'modelo_texto.joblib'))
-    with open(os.path.join(dir_modelos, 'clases_imagen.json')) as f:
-        clases = json.load(f)
+    try:
+        modelo_texto = joblib.load(os.path.join(dir_modelos, 'modelo_texto.joblib'))
+    except Exception:
+        modelo_texto = _entrenar_texto()
+    ruta_clases = os.path.join(dir_modelos, 'clases_imagen.json')
+    if os.path.exists(ruta_clases):
+        with open(ruta_clases) as f:
+            clases = json.load(f)
+    else:
+        clases = ['freshapples', 'freshbanana', 'freshoranges', 'rottenapples', 'rottenbanana', 'rottenoranges']
+    ruta_pesos = os.path.join(dir_modelos, 'resnet50_frutas.weights.h5')
+    if not os.path.exists(ruta_pesos):
+        _descargar_pesos(ruta_pesos)
     modelo_vision = construir_modelo_vision(len(clases))
-    modelo_vision.load_weights(os.path.join(dir_modelos, 'resnet50_frutas.weights.h5'))
+    modelo_vision.load_weights(ruta_pesos)
     return modelo_texto, modelo_vision, clases
 
 # ---------- Agente ----------
